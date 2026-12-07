@@ -1,4 +1,4 @@
-this is a spot where I put incredibox/sprunki mods and other scratch games in for archiving
+this is a spot where I put incredibox/sprunki mods and other games in for archiving
 
 
 
